@@ -1,0 +1,19 @@
+# Environment variables
+env/
+
+# Credentials
+credentials/
+None
+
+# Python cache
+__pycache__/
+
+# Poetry
+poetry.lock
+
+# Project related
+assets/
+dashboard/
+
+CLAUDE.md
+.claude/
